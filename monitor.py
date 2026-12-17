@@ -52,7 +52,7 @@ def check_stock():
         ("在庫なし" not in area_text and "販売終了" not in area_text)
     )
 
-    if is_in_stock:
+    if not is_in_stock:
         # 商品タイトルも取得して通知に含める
         title_tag = soup.find("h1")
         product_name = title_tag.get_text(strip=True) if title_tag else "対象商品"
