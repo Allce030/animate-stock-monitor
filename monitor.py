@@ -3,7 +3,7 @@ import sys
 import requests
 from playwright.sync_api import sync_playwright
 
-TARGET_URL = "https://animate-onlineshop.jp"
+TARGET_URL = "https://www.animate-onlineshop.jp/products/detail.php?product_id=3580738"
 WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")
 
 def send_discord_notification(message):
