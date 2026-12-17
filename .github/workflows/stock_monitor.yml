@@ -3,7 +3,7 @@ name: Animate Stock Monitor
 on:
   # 10分おきに定期実行（UTC基準）
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '*/5 * * * *'
   # GitHubの画面から手動でもテスト実行できるようにする設定
   workflow_dispatch:
 
